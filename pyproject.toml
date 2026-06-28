@@ -1,0 +1,23 @@
+[project]
+name = "recall-probe"
+version = "0.1.0"
+description = "Measure your local memory/RAG retrieval recall on the public LongMemEval benchmark — offline, deterministic, zero egress."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["rag", "retrieval", "benchmark", "memory", "longmemeval", "embeddings", "recall", "evaluation"]
+dependencies = [
+    "fastembed>=0.4",
+    "numpy>=1.24",
+]
+
+[project.scripts]
+recall-probe = "recall_probe:main"
+recall-gate = "recall_gate:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["recall_probe", "recall_gate"]

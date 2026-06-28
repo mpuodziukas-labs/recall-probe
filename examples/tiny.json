@@ -1,0 +1,46 @@
+[
+  {
+    "question_id": "ex_001",
+    "question_type": "single-session-user",
+    "question": "What breed is my dog?",
+    "answer": "a border collie",
+    "haystack_session_ids": ["s_weather", "s_dog", "s_car"],
+    "answer_session_ids": ["s_dog"],
+    "haystack_sessions": [
+      [
+        {"role": "user", "content": "Will it rain this weekend? I want to go hiking."},
+        {"role": "assistant", "content": "The forecast shows clear skies Saturday and light rain Sunday afternoon."}
+      ],
+      [
+        {"role": "user", "content": "I just adopted a border collie puppy named Pixel. Any tips for the first week?"},
+        {"role": "assistant", "content": "Congrats on the border collie! Crate training and a consistent schedule help a lot in week one."}
+      ],
+      [
+        {"role": "user", "content": "My car is making a rattling noise when I brake."},
+        {"role": "assistant", "content": "A rattle on braking is often worn brake pads or a loose caliper clip. Worth a mechanic check."}
+      ]
+    ]
+  },
+  {
+    "question_id": "ex_002",
+    "question_type": "single-session-preference",
+    "question": "What programming language did I say I prefer for scripting?",
+    "answer": "Python",
+    "haystack_session_ids": ["s_lang", "s_food", "s_trip"],
+    "answer_session_ids": ["s_lang"],
+    "haystack_sessions": [
+      [
+        {"role": "user", "content": "For quick scripting I really prefer Python over Bash, it's just more readable to me."},
+        {"role": "assistant", "content": "Python is a great choice for readable scripts. Bash still wins for simple shell glue, but Python scales better."}
+      ],
+      [
+        {"role": "user", "content": "What's a good recipe for a quick weeknight pasta?"},
+        {"role": "assistant", "content": "Cacio e pepe is fast: pasta, pecorino, black pepper, and a little starchy pasta water."}
+      ],
+      [
+        {"role": "user", "content": "I'm planning a trip to Lisbon in the spring."},
+        {"role": "assistant", "content": "Lisbon in spring is lovely. Don't miss the Alfama district and a day trip to Sintra."}
+      ]
+    ]
+  }
+]

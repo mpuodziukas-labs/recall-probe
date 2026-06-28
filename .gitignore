@@ -1,0 +1,18 @@
+# benchmark data (download it yourself — see README)
+*.json
+!examples/*.json
+longmemeval*.json
+# gate state
+.recall_gate.json
+.recall_last.json
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+# embedding model cache
+.fastembed_cache/
+.cache/
